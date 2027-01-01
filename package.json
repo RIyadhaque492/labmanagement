@@ -1,0 +1,1 @@
+{"name":"unicare","private":true,"type":"module","scripts":{"setup":"node scripts/setup.js"},"dependencies":{"@neondatabase/serverless":"^1.0.0"}}
